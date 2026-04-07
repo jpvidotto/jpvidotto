@@ -29,7 +29,7 @@ Me chamo João Dias, tenho 24 anos e sou natural de São Paulo. Sou apaixonado p
     align="left" 
     alt="Python"
     title="Python" 
-    width="30px" 
+    width="45px" 
     style="padding-right: 15px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg" 
 />
@@ -37,7 +37,7 @@ Me chamo João Dias, tenho 24 anos e sou natural de São Paulo. Sou apaixonado p
     align="left" 
     alt="Pandas" 
     title="Pandas"
-    width="30px" 
+    width="45px" 
     style="padding-right: 15px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original-wordmark.svg" 
 />
@@ -45,7 +45,7 @@ Me chamo João Dias, tenho 24 anos e sou natural de São Paulo. Sou apaixonado p
     align="left" 
     alt="Matplotlib" 
     title="Matplotlib"
-    width="30px" 
+    width="45px" 
     style="padding-right: 15px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original-wordmark.svg" 
 />
@@ -53,7 +53,7 @@ Me chamo João Dias, tenho 24 anos e sou natural de São Paulo. Sou apaixonado p
     align="left" 
     alt="NumPy"
     title="NumPy" 
-    width="30px" 
+    width="45px" 
     style="padding-right: 15px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original-wordmark.svg" 
 />
@@ -61,23 +61,15 @@ Me chamo João Dias, tenho 24 anos e sou natural de São Paulo. Sou apaixonado p
     align="left" 
     alt="Plotly"
     title="Plotly" 
-    width="30px" 
+    width="45px" 
     style="padding-right: 15px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/plotly/plotly-original.svg" 
 />
 <img 
     align="left" 
-    alt="Next.js" 
-    title="Next.js"
-    width="30px" 
-    style="padding-right: 15px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" 
-/>
-<img 
-    align="left" 
     alt="Git" 
     title="Git"
-    width="30px" 
+    width="45px" 
     style="padding-right: 15px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
 />
