@@ -86,3 +86,7 @@ Me chamo João Dias, tenho 24 anos e sou natural de São Paulo. Sou apaixonado p
 <br/>
 <br/>
 
+
+### 📫 Como entrar em contato
+- **LinkedIn:** https://www.linkedin.com/in/joao-vidotto/
+- **E-mail:** jpvidotto@hotmail.com
